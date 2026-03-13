@@ -1,0 +1,13 @@
+# Build artifacts
+target/
+
+# Binary files
+industrial_db.bin
+ebpf-db-user/industrial_db.bin
+
+# IDE files
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db

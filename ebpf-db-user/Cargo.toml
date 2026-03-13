@@ -1,0 +1,17 @@
+[package]
+name = "ebpf-db-user"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# 统一使用 git 引用，移除 features = ["user"]
+aya = { git = "https://github.com/aya-rs/aya", rev = "4cc14020" }
+ebpf-db-common = { path = "../ebpf-db-common" }
+tokio = { version = "1", features = ["full"] }
+anyhow = "1.0"
+env_logger = "0.10"
+log = "0.4"
+
+[[bin]]
+name = "ebpf-db-user"
+path = "src/main.rs"

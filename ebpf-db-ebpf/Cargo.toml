@@ -1,0 +1,12 @@
+[package]
+name = "ebpf-db-ebpf"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+aya-ebpf = { git = "https://github.com/aya-rs/aya", rev = "4cc14020" }
+ebpf-db-common = { path = "../ebpf-db-common" }
+
+[[bin]]
+name = "ebpf-db"
+path = "src/main.rs"
